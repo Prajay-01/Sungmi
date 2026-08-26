@@ -1,0 +1,44 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="cabinLightBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#F2EFE8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" rx="8" fill="url(#cabinLightBg)"/>
+
+  <!-- Modular Marine Living Cabin Layout Scheme -->
+  <g transform="translate(65, 45)">
+    <!-- Cabin External Modular Steel Perimeter -->
+    <rect x="0" y="0" width="470" height="310" rx="6" fill="#FFFFFF" stroke="#08182B" stroke-width="2"/>
+
+    <!-- Living Quarter: Bunk Berth Area -->
+    <rect x="25" y="30" width="165" height="90" rx="4" fill="#F8FAFC" stroke="#08182B" stroke-width="1.5"/>
+    <rect x="35" y="38" width="45" height="32" rx="2" fill="#E2E8F0"/>
+    <text x="88" y="70" fill="#08182B" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold">CREW BERTH</text>
+
+    <!-- Work Desk & Wardrobe Module -->
+    <rect x="25" y="145" width="115" height="135" rx="4" fill="#F8FAFC" stroke="#08182B" stroke-width="1.5"/>
+    <rect x="35" y="158" width="95" height="38" rx="2" fill="#FFFFFF" stroke="#0A5C44" stroke-width="1"/>
+    <text x="45" y="180" fill="#0A5C44" font-family="-apple-system, BlinkMacSystemFont, monospace" font-size="9" font-weight="bold">WORK DESK</text>
+    <text x="45" y="240" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">WARDROBE</text>
+
+    <!-- Integrated Prefabricated Wet Unit Inside Cabin -->
+    <rect x="280" y="30" width="165" height="155" rx="4" fill="#F8FAFC" stroke="#0A5C44" stroke-width="2"/>
+    <circle cx="362" cy="85" r="24" fill="#FFFFFF" stroke="#08182B" stroke-width="1.5"/>
+    <text x="310" y="148" fill="#0A5C44" font-family="-apple-system, BlinkMacSystemFont, monospace" font-size="10" font-weight="bold">INTEGRATED WET POD</text>
+
+    <!-- Entryway Fire Door Access -->
+    <rect x="335" y="245" width="110" height="55" rx="3" fill="#FAF9F5" stroke="#08182B" stroke-width="1.5"/>
+    <line x1="335" y1="298" x2="445" y2="298" stroke="#0A5C44" stroke-width="4"/>
+    <text x="345" y="275" fill="#08182B" font-family="-apple-system, BlinkMacSystemFont, monospace" font-size="10" font-weight="bold">A-60 ENTRY</text>
+
+    <!-- Ceiling Services Line (HVAC / Lighting Trunk) -->
+    <line x1="25" y1="15" x2="445" y2="15" stroke="#0A5C44" stroke-width="2" stroke-dasharray="6 3"/>
+  </g>
+
+  <!-- Tag (Top Right) -->
+  <rect x="330" y="18" width="240" height="26" rx="4" fill="#08182B"/>
+  <text x="342" y="35" fill="#FAF9F5" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold">TURNKEY PRE-FITTED CABINS</text>
+</svg>

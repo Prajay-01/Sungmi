@@ -1,0 +1,49 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="wallLightBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#F2EFE8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" rx="8" fill="url(#wallLightBg)"/>
+
+  <!-- Wall Panel Interlocking Assembly Scheme -->
+  <g transform="translate(80, 50)">
+    <!-- Base Aluminium Runner Channel -->
+    <rect x="0" y="270" width="440" height="26" rx="3" fill="#08182B"/>
+    <text x="20" y="287" fill="#0A5C44" font-family="-apple-system, BlinkMacSystemFont, monospace" font-size="10" font-weight="bold">CORROSION-RESISTANT ALUMINIUM RUNNER</text>
+
+    <!-- Panel 1: Cross Section Mineral Wool Core -->
+    <g transform="translate(20, 15)">
+      <rect x="0" y="0" width="125" height="245" rx="3" fill="#FFFFFF" stroke="#08182B" stroke-width="1.5"/>
+      <rect x="15" y="25" width="95" height="195" rx="2" fill="#F8FAFC" stroke="#0A5C44" stroke-width="1"/>
+      <line x1="15" y1="70" x2="110" y2="70" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 2"/>
+      <line x1="15" y1="120" x2="110" y2="120" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 2"/>
+      <line x1="15" y1="170" x2="110" y2="170" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 2"/>
+      <text x="28" y="125" fill="#08182B" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="bold">MINERAL WOOL</text>
+    </g>
+
+    <!-- Panel 2: Insert Spline Interlock Joint -->
+    <g transform="translate(155, 15)">
+      <rect x="0" y="0" width="125" height="245" rx="3" fill="#FFFFFF" stroke="#08182B" stroke-width="1.5"/>
+      <line x1="0" y1="0" x2="0" y2="245" stroke="#0A5C44" stroke-width="3"/>
+      <circle cx="62" cy="120" r="18" fill="#FAF9F5" stroke="#0A5C44" stroke-width="1.5"/>
+      <text x="50" y="124" fill="#0A5C44" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold">B-15</text>
+    </g>
+
+    <!-- Panel 3: Finished Surface Section -->
+    <g transform="translate(290, 15)">
+      <rect x="0" y="0" width="135" height="245" rx="3" fill="#FFFFFF" stroke="#08182B" stroke-width="1.5"/>
+      <line x1="0" y1="60" x2="135" y2="60" stroke="#E2E8F0" stroke-width="1"/>
+      <line x1="0" y1="120" x2="135" y2="120" stroke="#E2E8F0" stroke-width="1"/>
+      <line x1="0" y1="180" x2="135" y2="180" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="20" y="95" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">DECORATIVE FILM</text>
+      <text x="20" y="150" fill="#08182B" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold">SOUND DAMPING</text>
+    </g>
+  </g>
+
+  <!-- Tag (Top Right) -->
+  <rect x="375" y="22" width="190" height="26" rx="4" fill="#08182B"/>
+  <text x="390" y="39" fill="#FAF9F5" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold">B-0 / B-15 MODULAR WALLS</text>
+</svg>

@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="infraLightBg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#F0ECE2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" rx="6" fill="url(#infraLightBg3)"/>
+
+  <!-- Hydraulic CNC Press Brake Scheme -->
+  <g transform="translate(70, 25)">
+    <!-- Top Hydraulic Ram & Punch Tool -->
+    <rect x="30" y="10" width="200" height="32" rx="3" fill="#08182B"/>
+    <polygon points="40,42 220,42 200,82 60,82" fill="#FFFFFF" stroke="#08182B" stroke-width="1.5"/>
+    <!-- Bent Steel Sheet Profile -->
+    <path d="M 30 112 L 130 142 L 230 112" fill="none" stroke="#0A5C44" stroke-width="5" stroke-linecap="round"/>
+    <!-- Bottom V-Die Block -->
+    <polygon points="50,145 210,145 230,172 30,172" fill="#FFFFFF" stroke="#08182B" stroke-width="1.5"/>
+    <rect x="20" y="172" width="220" height="20" rx="2" fill="#08182B"/>
+  </g>
+
+  <rect x="15" y="195" width="225" height="24" rx="3" fill="#08182B"/>
+  <text x="25" y="211" fill="#FAF9F5" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold">HYDRAULIC SHEET METAL BENDING</text>
+</svg>
